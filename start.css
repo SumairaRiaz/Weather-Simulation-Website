@@ -1,0 +1,152 @@
+body.start-body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+    color: white;
+    position: relative;
+}
+
+/* World Map */
+.world-map {
+    position: absolute;
+    width: 80%;
+    max-width: 1000px;
+    opacity: 0.08;
+    animation: floatMap 10s ease-in-out infinite;
+    z-index: 0;
+    filter: drop-shadow(0 0 6px #ffffff33);
+}
+
+/* Floating effect */
+@keyframes floatMap {
+    0%, 100% {
+        transform: translateY(-10px);
+    }
+    50% {
+        transform: translateY(10px);
+    }
+}
+
+/* Site title in top-left */
+.site-title {
+    position: absolute;
+    top: 25px;
+    left: 30px;
+    font-size: 1.6em;
+    font-weight: 600;
+    background: linear-gradient(90deg, #ffecd2, #fcb69f, #ffecd2);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmerText 3s ease-in-out infinite, floatTitle 4s ease-in-out infinite;
+    text-shadow: 0 0 8px rgba(255,255,255,0.2);
+    z-index: 2;
+}
+
+/* Existing shimmer animation */
+@keyframes shimmerText {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 200% 50%;
+    }
+}
+
+/* New floating effect */
+@keyframes floatTitle {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+@keyframes shimmerText {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 200% 50%;
+    }
+}
+
+/* Fade and slide in from left */
+@keyframes fadeInSlide {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Main content container */
+.start-container {
+    z-index: 1;
+    text-align: center;
+}
+
+/* Glowing welcome text */
+.floating-text {
+    font-size: 3.5em;
+    font-weight: bold;
+    letter-spacing: 2px;
+    animation: floatGlow 3s ease-in-out infinite, fadeInScale 1.5s ease-out;
+    text-shadow: 0 0 10px rgba(255,255,255,0.3), 0 0 20px rgba(255,255,255,0.2);
+}
+
+/* Developer name animation */
+.developer {
+    position: absolute;
+    bottom: 30px;
+    font-size: 1.1em;
+    opacity: 0;
+    animation: fadeInUp 2s ease forwards 2s;
+}
+
+/* Floating glow effect */
+@keyframes floatGlow {
+    0%, 100% {
+        transform: translateY(-10px);
+        text-shadow: 0 0 10px rgba(255,255,255,0.3), 0 0 20px rgba(255,255,255,0.2);
+    }
+    50% {
+        transform: translateY(10px);
+        text-shadow: 0 0 20px rgba(255,255,255,0.5), 0 0 30px rgba(255,255,255,0.3);
+    }
+}
+
+/* Zoom-in on load */
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Fade developer text from bottom */
+@keyframes fadeInUp {
+    0% {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

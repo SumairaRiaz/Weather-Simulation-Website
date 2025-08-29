@@ -1,0 +1,128 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@300..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Rubik", sans-serif;
+}
+
+:root {
+  --font-color-main: #332464;
+  --white-color: #fff;
+}
+
+body {
+  background: url('https://img.freepik.com/free-photo/white-cloud-blue-sky-sea_74190-4488.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.pc {
+  width: 800px;
+  height: 600px;
+  margin: auto;
+  border-radius: 40px;
+  border: 1px solid var(--font-color-main);
+  background: url('https://img.freepik.com/free-photo/white-cloud-blue-sky-sea_74190-4488.jpg') no-repeat center center;
+  background-size: cover;
+}
+
+nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  bottom: 5px;
+  width: 250px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 40px;
+  background-color: var(--font-color-main);
+  border: 2px solid var(--white-color);
+}
+
+nav ul {
+  display: flex;
+  gap: 2pc;
+  list-style: none;
+}
+
+nav ul li a {
+  color: var(--white-color);
+  font-size: 18px;
+}
+
+.active {
+  background-color: var(--white-color);
+  color: var(--font-color-main);
+  border-radius: 100px;
+  padding: 8px 15px;
+}
+
+h3 {
+  text-align: center;
+  margin: 30px 0;
+  color: var(--font-color-main);
+}
+
+/* Box Style */
+.return {
+  display: block;
+}
+
+.box {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 40px;
+  background: url('https://img.freepik.com/free-photo/white-cloud-blue-sky-sea_74190-4488.jpg') no-repeat center center;
+  background-size: cover;
+  border: 1px solid black;
+  border-radius: 40px;
+}
+
+.menu-list {
+  list-style: none;
+  display: grid;
+  gap: 20px;
+  font-size: 20px;
+  color: var(--font-color-main);
+}
+
+.menu-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--white-color);
+  padding: 15px 20px;
+  border-radius: 20px;
+  box-shadow: 1px 2px 4px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+.menu-list li:hover {
+  background-color: var(--font-color-main);
+  color: var(--white-color);
+}
+
+
+
+.alert-bar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #0f172a;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+  z-index: 9999;
+  display: none;
+  animation: slideDown 0.5s ease forwards;
+}
+
+@keyframes slideDown {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(0); }
+}

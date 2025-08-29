@@ -1,0 +1,128 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Rubik", sans-serif;
+}
+
+body {
+  background: url('https://img.freepik.com/free-photo/white-cloud-blue-sky-sea_74190-4488.jpg') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.feedback-container {
+  width: 800px;
+  min-height: 600px;
+  padding: 40px;
+  border: 1px solid black;
+  border-radius: 40px;
+  background: url('https://img.freepik.com/free-photo/white-cloud-blue-sky-sea_74190-4488.jpg') no-repeat center center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+h1 {
+  color: #332464;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.star-rating {
+  display: flex;
+  gap: 8px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Star styling */
+.star {
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.star.active {
+  color: gold;
+}
+
+textarea {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  resize: none;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 30px;
+  background-color: #332464;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #4b3b8f;
+}
+
+#feedbackList {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.feedback-item {
+  background-color: #3b82f6;
+  padding: 15px 20px;
+  border-radius: 30px;
+  color: gold;
+  font-size: 16px;
+  border: 1px solid black;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+.display-star {
+  font-size: 22px;
+  color: white;
+}
+
+.display-star.gold {
+  color: gold;
+}
+.login-section {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+#usernameInput {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  flex: 1;
+}
